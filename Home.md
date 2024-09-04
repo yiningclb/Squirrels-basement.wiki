@@ -46,6 +46,8 @@ Scoring: Each time the bird successfully passes through a pair of pipes, the sco
 Game Over: The game ends if the bird collides with a pipe or falls off the screen. Press the Spacebar to restart after a game over.
 
 ## Examples
+![image](https://github.com/user-attachments/assets/49cff45c-fe9c-4441-a68a-0837a762be7c)
+![image](https://github.com/user-attachments/assets/a14af719-2638-4f3f-a146-68930ea73230)
 
 
 ## Customization
@@ -71,14 +73,8 @@ Game Over: The game ends if the bird collides with a pipe or falls off the scree
 * Image Not Found Error: Verify that all image paths are correct and that images are in the specified directories.
 * Game Crashes: Check for missing dependencies or incorrect file paths. Ensure all required files are in place.
 
-## Contribution
 
-## Credits and Acknowledgements
-* Pygame Community: For the tools and support.
-* Font Providers: [Include sources for fonts used].
-* Music and Sound Effects: [Include sources or acknowledgements for music and sound effects].
-
-For more information, visit the Pygame documentation or join the [Pygame community](https://www.pygame.org/contribute.html).
+For more information, visit the [Pygame documentation](https://www.pygame.org/docs/) or join the [Pygame community](https://www.pygame.org/contribute.html).
 
 
 
