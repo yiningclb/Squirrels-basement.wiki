@@ -36,9 +36,8 @@ Pygame is an open-source library that enables Python developers to create games 
 
 ## Usage Instructions
 ### Controls
-* Any Keys: To start the game
-* Spacebar: To make the bird flap and rise
-*ESC: Exits the game
+* Spacebar: To make the bird flap and rise or start the game
+* ESC: Exits the game
 
 ### Gameplay
 Objective: Navigate the bird through gaps between pipes to achieve the highest score.
