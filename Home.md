@@ -2,9 +2,9 @@
 
 
 Our team has three members:
-Sun Yi Ning
-Melissa Wong Yuen Ying
-Joan Mooi Jing Wen
+* Sun Yi Ning
+* Melissa Wong Yuen Ying
+* Joan Mooi Jing Wen
 
 
 # Flappy Bird Game 
@@ -67,11 +67,6 @@ Game Over: The game ends if the bird collides with a pipe or falls off the scree
 * Difficulty: The game difficulty is static. Implementing dynamic difficulty adjustments could enhance gameplay.
 * Graphics and Sound: Limited to the provided assets. Adding more assets or customizing existing ones can improve the game's appearance and audio experience.
 * Performance: The game is designed for standard desktops. Performance may vary on different hardware configurations.
-
-## Troubleshooting
-* Font Not Found Error: Ensure pixel_font.ttf is present in the fonts/ directory. If not, download it from [source] or use an alternative font.
-* Image Not Found Error: Verify that all image paths are correct and that images are in the specified directories.
-* Game Crashes: Check for missing dependencies or incorrect file paths. Ensure all required files are in place.
 
 
 For more information, visit the [Pygame documentation](https://www.pygame.org/docs/) or join the [Pygame community](https://www.pygame.org/contribute.html).
