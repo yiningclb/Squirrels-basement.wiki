@@ -1,4 +1,4 @@
-**# Welcome to the Squirrels-basement wiki!**
+**# Welcome to the Squirrels-basement wiki! **
 
 ***
 
@@ -9,7 +9,7 @@ Joan Mooi Jing Wen
 
 ***
 
-**# Flappy Bird Game **
+** # Flappy Bird Game **
 
 Welcome to the wiki for the Flappy Bird game project developed using Pygame. This project aims to recreate the classic Flappy Bird game with some custom features and enhancements.
 
